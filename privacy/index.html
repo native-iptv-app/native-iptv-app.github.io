@@ -27,8 +27,8 @@ section + section { margin-top:4rem; padding-top:1rem; border-top:3px solid var(
 <nav aria-label="Language / Langue"><a href="#fr" hreflang="fr">Français</a><a href="#en" hreflang="en">English</a></nav>
 <section id="fr" lang="fr">
 <h1>Politique de confidentialité : Native IPTV</h1>
-<p><em>Dernière mise à jour : 17 novembre 2026.</em></p>
-<p><strong>Native IPTV</strong> (« l'app ») est un lecteur de flux IPTV pour Apple TV, iPhone et Mac. Elle ne fournit aucun contenu : vous y ajoutez votre propre abonnement.</p>
+<p><em>Dernière mise à jour : 8 décembre 2026.</em></p>
+<p><strong>Native IPTV</strong> (« l'app ») est un lecteur de flux IPTV pour Apple TV, iPhone, iPad et Mac. Elle ne fournit aucun contenu : vous y ajoutez votre propre abonnement.</p>
 <h2>En bref</h2>
 <ul>
 <li><strong>Aucun compte, aucune publicité, aucun suivi.</strong> L'app n'utilise ni outil d'analyse, ni traceur, ni régie publicitaire, et ne vend aucune donnée.</li>
@@ -44,7 +44,12 @@ section + section { margin-top:4rem; padding-top:1rem; border-top:3px solid var(
 <li><strong>Vos sources</strong> : nom, adresse du serveur, identifiant et mot de passe de votre abonnement IPTV (ou adresse de votre playlist M3U), de votre serveur multimédia (Jellyfin, Emby, Plex) ou de votre partage de fichiers (SMB, WebDAV, FTP, DLNA). Les identifiants et jetons d'accès sont conservés dans le <strong>Trousseau</strong> de l'appareil.</li>
 <li><strong>Vos profils</strong> et pour chacun : favoris, liste de lecture, progression de lecture, historique « récemment regardés », réglages.</li>
 <li><strong>Native IPTV Pro</strong> : l'état de votre achat, tel que l'App Store le confirme, et le temps de lecture gratuite utilisé dans la journée.</li>
-<li><strong>Vos rappels de programmes</strong> (notifications locales sur iPhone et Mac).</li>
+<li><strong>Vos rappels de programmes et alertes nouveaux épisodes (Cloche)</strong> : notifications locales sur iPhone, iPad et Mac. La vérification des nouveaux épisodes interroge uniquement vos propres sources configurées directement depuis votre appareil.</li>
+<li><strong>Face ID / Touch ID / Apple Watch</strong> : le déverrouillage biométrique du contrôle parental et des profils protégés est géré intégralement par le système (Enclave sécurisée Apple). Native IPTV ne lit, ne stocke et ne transmet aucune donnée biométrique.</li>
+<li><strong>Widgets, Dynamic Island, Centre de contrôle et Siri / Raccourcis</strong> : un instantané local minimal (reprises et chaînes favorites, filtrées par le contrôle parental) est stocké uniquement dans le groupe d'apps privé de votre appareil.</li>
+<li><strong>Continuité Handoff</strong> : transmet uniquement l'identifiant du titre et la position de lecture entre vos appareils Apple via Continuity — aucune adresse de flux ni aucun identifiant d'abonnement n'est transmis.</li>
+<li><strong>Ajout de source par QR Code (Apple TV)</strong> : un serveur HTTP local éphémère, protégé par un jeton unique, fonctionne uniquement sur votre réseau Wi-Fi domestique le temps du transfert depuis votre iPhone. Aucune donnée ne passe par un serveur cloud.</li>
+<li><strong>Contrôle du direct (Timeshift)</strong> : tampon temporaire en mémoire vive sur l'appareil, automatiquement purgé au changement de chaîne ou à la fermeture du lecteur.</li>
 <li><strong>Vos recherches récentes</strong> (dix au plus), gardées sur l'appareil uniquement.</li>
 <li><strong>Des copies temporaires</strong> : catalogue de votre source, guide des programmes, images, informations TMDB (caches), journaux de diagnostic locaux (jamais d'adresse de flux ni d'identifiant).</li>
 <li><strong>Vos téléchargements</strong>, sur iPhone et Mac.</li>
@@ -101,8 +106,8 @@ section + section { margin-top:4rem; padding-top:1rem; border-top:3px solid var(
 </section>
 <section id="en" lang="en">
 <h1>Privacy Policy: Native IPTV</h1>
-<p><em>Last updated: November 17, 2026.</em></p>
-<p><strong>Native IPTV</strong> ("the app") is an IPTV stream player for Apple TV, iPhone and Mac. It provides no content: you add your own subscription.</p>
+<p><em>Last updated: December 8, 2026.</em></p>
+<p><strong>Native IPTV</strong> ("the app") is an IPTV stream player for Apple TV, iPhone, iPad and Mac. It provides no content: you add your own subscription.</p>
 <h2>In short</h2>
 <ul>
 <li><strong>No account, no ads, no tracking.</strong> The app uses no analytics tool, no tracker and no ad network, and sells no data.</li>
@@ -118,7 +123,12 @@ section + section { margin-top:4rem; padding-top:1rem; border-top:3px solid var(
 <li><strong>Your sources</strong>: name, server address, username and password of your IPTV subscription (or your M3U playlist address), of your media server (Jellyfin, Emby, Plex) or of your file share (SMB, WebDAV, FTP, DLNA). Credentials and access tokens are kept in the device <strong>Keychain</strong>.</li>
 <li><strong>Your profiles</strong> and, for each: favorites, watchlist, playback progress, recently watched history, settings.</li>
 <li><strong>Native IPTV Pro</strong>: the state of your purchase, as confirmed by the App Store, and the free playback time used during the day.</li>
-<li><strong>Your programme reminders</strong> (local notifications on iPhone and Mac).</li>
+<li><strong>Your programme reminders and new episode alerts (Bell)</strong>: local notifications on iPhone, iPad and Mac. New-episode checks query only your own configured sources directly from your device.</li>
+<li><strong>Face ID / Touch ID / Apple Watch</strong>: biometric unlock for parental controls and protected profiles is handled entirely on-device by Apple's Secure Enclave. Native IPTV never reads, stores or transmits any biometric data.</li>
+<li><strong>Widgets, Dynamic Island, Control Center and Siri / Shortcuts</strong>: a minimal local snapshot (continue watching and favorite channels, respecting parental restrictions) is stored strictly in your device's private App Group container.</li>
+<li><strong>Handoff Continuity</strong>: transfers only the title identifier and playback position across your Apple devices via Continuity — no stream URL and no subscription credential is ever transmitted.</li>
+<li><strong>QR Code Source Pairing (Apple TV)</strong>: an ephemeral local HTTP server protected by a one-time token runs strictly on your home Wi-Fi network during transfer from your iPhone. Nothing passes through any cloud server.</li>
+<li><strong>Live Timeshift</strong>: temporary in-memory buffer on your device, automatically cleared when changing channels or closing the player.</li>
 <li><strong>Your recent searches</strong> (ten at most), kept on the device only.</li>
 <li><strong>Temporary copies</strong>: your source's catalog, program guide, images, TMDB information (caches), local diagnostic logs (never a stream address or a credential).</li>
 <li><strong>Your downloads</strong>, on iPhone and Mac.</li>
